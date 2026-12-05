@@ -15,8 +15,11 @@ export const site = {
   email: 'daxlax5@gmail.com',
   linkedin: 'https://www.linkedin.com/in/axlcabunoc',
   github: 'https://github.com/daxlax5',
-  /** Served from public/, so the path is absolute and works from any page. */
-  resume: '/Axl-Cabunoc-Resume.pdf',
+  /** Served from public/, so the paths are absolute and work from any page. */
+  resumes: [
+    { label: 'Resume (Full stack)', href: '/Axl-Cabunoc-Resume-Full-Stack.pdf' },
+    { label: 'Resume (AI automation)', href: '/Axl-Cabunoc-Resume-AI-Automation.pdf' },
+  ],
   location: 'Cebu City, Philippines',
   jobTitle: 'Software Engineer',
   employer: 'Alliance Software',

@@ -17,6 +17,11 @@ export default defineConfig({
   // No trailing slash, so /workflows/instagram-lead-scraper matches the
   // cleanUrls behaviour of the original static deployment.
   trailingSlash: 'never',
+  // The resume was split into two. Old links (shared in past applications)
+  // land on the full stack version.
+  redirects: {
+    '/Axl-Cabunoc-Resume.pdf': '/Axl-Cabunoc-Resume-Full-Stack.pdf',
+  },
   markdown: {
     // Keep straight quotes and hyphens exactly as written in the .md files.
     processor: satteri({ features: { smartPunctuation: false } }),

@@ -25,7 +25,7 @@ const bare = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
     <a href={`mailto:${site.email}`}>{site.email}</a>
     <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
     <a href={site.github} rel="me noopener" target="_blank">GitHub</a>
-    <a href={site.resume} target="_blank">Resume</a>
+    {site.resumes.map((resume) => <a href={resume.href} target="_blank">{resume.label}</a>)}
   </div>
 
   <Section id="work" title="Selected work" intro={site.intro.work}>
