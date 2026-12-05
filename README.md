@@ -23,7 +23,8 @@ The design is intentional and fixed: white background, Instrument Sans only, one
 astro.config.ts          site URL, Vercel adapter, sitemap, markdown settings
 vercel.json              { "cleanUrls": true }
 public/
-  Axl-Cabunoc-Resume.pdf served as-is at /Axl-Cabunoc-Resume.pdf
+  Axl-Cabunoc-Resume-Full-Stack.pdf     served as-is at /Axl-Cabunoc-Resume-Full-Stack.pdf
+  Axl-Cabunoc-Resume-AI-Automation.pdf  served as-is at /Axl-Cabunoc-Resume-AI-Automation.pdf
   favicon.svg
 src/
   assets/workflows/      n8n canvas screenshots (WebP), one per automation entry
