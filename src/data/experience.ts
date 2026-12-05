@@ -28,11 +28,11 @@ export const experience: Role[] = [
       'Automation, AI agent, and infrastructure work for clients in real estate, construction, coaching, and content, delivered as projects and ongoing retainers with written scope before every build.',
   },
   {
-    when: 'Internship',
+    when: 'May to August 2024',
     org: 'Encloudment',
     role: 'Web Developer Intern',
     summary:
-      'Three month remote internship contributing to front end and back end features, debugging, and team Git workflows.',
+      'Three month internship in Cebu City contributing to front end and back end features, debugging, and team Git workflows.',
   },
   {
     when: '2021 to 2025',
