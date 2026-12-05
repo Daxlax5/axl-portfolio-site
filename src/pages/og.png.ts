@@ -33,6 +33,7 @@ export const GET: APIRoute = async () => {
     {
       width: WIDTH,
       height: HEIGHT,
+      boxSizing: 'border-box',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'space-between',
@@ -45,7 +46,7 @@ export const GET: APIRoute = async () => {
       el('div', { fontSize: 28, fontWeight: 600, letterSpacing: '-0.28px' }, site.name),
       el(
         'div',
-        { fontSize: 64, fontWeight: 500, lineHeight: 1.12, letterSpacing: '-1.6px', maxWidth: 980 },
+        { fontSize: 64, fontWeight: 500, lineHeight: 1.12, letterSpacing: '-1.6px', maxWidth: 940 },
         site.tagline,
       ),
       el(
